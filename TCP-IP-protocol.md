@@ -50,4 +50,43 @@ tcp header mnimum length is 20 octets
  internet layer
  network access layer
  physical layer
+
+TCP/IP transmission contrl protocol/ internet protocol 
+8 bits = 1 byte = 1 octet 
+32 bit =4 byte
+8bits : 00000000 - 11111111 = 0-255
+165.132.126.159
+this translates to binary form 
+1 ip address for each interface is required
+subnet mask
+subnets are subdivision of the overall internet 
+internet is divided to subnets to smaller subnets 
+msb most significant bit 
+lsb least significant bit
+subnet mask is used tomask the ip address if it belongs to the subnet or not
+255.255.252.0 = 111111.1111.111100.000000
+unused ip address might be wasted or reserved for future use
+default gateway is the router that will send and receive all internet ip packets 
+
+dns server 
+domain name server
+prefered dns server is main
+alternate dns server is backup
+
+
+
+www.facebook.com  this is converted to ip address i.e 175.125.133.122
+here facebook is domain name
+
+
+DHCP
+dynamic host configuration protocol
+this does all the above processes automaticaly in presence of a local dhcp server
+ipv4 is 32bits long and is limited
+ipv6 has multiple addresses
+dhcp is efficient as it reuses and stores ip addresses in the server 
+
+
+11111111.11111111.11111111.11000000
+0's are the ip addresses that will be used according to the requirement
  
