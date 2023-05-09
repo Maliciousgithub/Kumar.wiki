@@ -10,11 +10,12 @@ Recon-ng: Recon-ng is a reconnaissance / OSINT tool with an interface similar to
 
 -------------------------------------------------------------------------------------------------------------------------------
 
-VULNERABLITY ANALYSIS 
+VULNERABILITY ANALYSIS 
 
 Nikto: Nikto is a free software command-line vulnerability scanner that scans webservers for dangerous files/CGIs, outdated server software and other problems. It performs generic and server type specific checks.
 
 Nessus: Nessus is an open-source network vulnerability scanner that uses the Common Vulnerabilities and Exposures architecture for easy cross-linking between compliant security tools. Nessus employs the Nessus Attack Scripting Language (NASL), a simple language that describes individual threats and potential attacks.
+
 -------------------------------------------------------------------------------------------------------------------------------
 
 
